@@ -1,6 +1,6 @@
 {
   "name": "kr-tax-review",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "한국 세법 검토에서 옛 부칙 특례와 감면 규정을 빠뜨리지 않도록 조회 절차, 예외 탐색 에이전트, 누락 점검 훅을 함께 제공합니다.",
   "author": { "name": "dika9394" },
   "homepage": "https://github.com/dika9394/kr-tax-review",
