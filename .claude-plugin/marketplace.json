@@ -1,0 +1,12 @@
+{
+  "name": "kr-tax-review",
+  "description": "한국 세법 검토용 Claude Code 플러그인",
+  "owner": { "name": "dika9394" },
+  "plugins": [
+    {
+      "name": "kr-tax-review",
+      "source": "./",
+      "description": "한국 세법 검토에서 옛 부칙 특례와 감면 규정을 빠뜨리지 않도록 돕는 스킬, 에이전트, 훅"
+    }
+  ]
+}
